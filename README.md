@@ -1,6 +1,6 @@
-# Hi, I'm Tanish 👋
+# Hi, I'm Tanish
 
 🎓 Engineering Student at PICT  
-💻 Learning Java and DSA  
-🚀 Exploring Full Stack Development  
-📍 Pune, India
+💻 Java Developer  
+📚 Solving DSA  
+🚀 Learning Full Stack Development
